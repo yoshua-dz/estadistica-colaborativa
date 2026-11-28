@@ -36,3 +36,16 @@ plt.savefig(carpeta_graficas / "dispersion.png")
 plt.close()
 
 print("Grafica guardada correctamente.")
+
+# HISTOGRAMA
+
+plt.hist(edad, bins=15)
+
+plt.xlabel("Edad")
+plt.ylabel("Frecuencia")
+
+plt.title("Distribucion de edades")
+
+plt.savefig("graficas/histograma.png")
+
+plt.close()
