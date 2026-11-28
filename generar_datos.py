@@ -17,7 +17,7 @@ np.savetxt(
     datos,
     delimiter=",",
     header="edad,ingreso",
-    comments=""
+    comments="" 
 )
 
 # =====================================
